@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <ArduinoOTA.h>
 
-const char* ssid = "YOUR WIFI SSID";
-const char* password = "YOUR WIFI PASSWORD";
+const char* ssid = "TP-Link";
+const char* password = "";
 
 void setup() {
   WiFi.begin(ssid, password);
